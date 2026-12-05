@@ -12,6 +12,13 @@
     <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
+    <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+        <symbol id="icon-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+        <symbol id="icon-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+        <symbol id="icon-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+        <symbol id="icon-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+        <symbol id="icon-external-link" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    </svg>
     <details class="theme-menu">
         <summary class="theme-control"><span class="visually-hidden">Color scheme</span></summary>
         <div class="theme-extra" role="group" aria-label="Choose color scheme">
@@ -50,11 +57,11 @@
                 <section class="resume-section" aria-labelledby="contact-heading">
                     <h2 id="contact-heading">Contact</h2>
                     <ul class="resume-contact-list">
-                        <li><a href="tel:+13854248793">385-424-8793</a></li>
-                        <li><a href="mailto:esmesanchez3110@gmail.com">esmesanchez3110@gmail.com</a></li>
-                        <li><a href="https://linkedin.com/in/besmesanchez">linkedin.com/in/besmesanchez</a></li>
-                        <li><a href="https://github.com/EsmeS31">github.com/EsmeS31</a></li>
-                        <li><a href="https://the-coolest-work-ever-esmeportfolio.figma.site/">Portfolio design</a></li>
+                        <li><a class="contact-link" href="tel:+13854248793"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-phone"/></svg>385-424-8793</a></li>
+                        <li><a class="contact-link" href="mailto:esmesanchez3110@gmail.com"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-mail"/></svg>esmesanchez3110@gmail.com</a></li>
+                        <li><a class="contact-link" href="https://linkedin.com/in/besmesanchez"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-linkedin"/></svg>linkedin.com/in/besmesanchez</a></li>
+                        <li class="github-contact"><span>GitHub</span><a class="icon-only-link" href="https://github.com/EsmeS31" aria-label="Visit Esme Sanchez on GitHub"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"/></svg></a></li>
+                        <li><a class="contact-link" href="https://the-coolest-work-ever-esmeportfolio.figma.site/"><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-external-link"/></svg>Portfolio design</a></li>
                     </ul>
                 </section>
 
