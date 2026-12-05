@@ -54,6 +54,21 @@ system sans-serif stack for comfortable reading.
 - [Resume](resume.html)
 - [Contact](contact.html)
 
+## Unit 7 Homepage Notes
+The reimagined BYU-Idaho page loads the shared `css/main.css` file and adds
+page-specific styles beside its `index.html`. It uses BYU-Idaho Brand Blue
+(`#006EB6`) with black, white, and neutral gray. The page uses the browser's
+system sans-serif font as a web-safe stand-in for the licensed Acumin and
+Minion fonts used for official public-facing materials. The dark theme uses
+charcoal surfaces, light text, and Brand Blue accents, and follows the visitor's
+system preference by default. The visible student-work notice makes clear
+that this is a class project and not the official university website.
+
+The [BYU-Idaho brand color guide](https://www.byui.edu/branding/color-guide),
+[font guidance](https://www.byui.edu/branding/fonts-typefaces), and
+[official logo guidance](https://www.byui.edu/branding/logos/official) informed
+these choices.
+
 ## Token Audit
 I removed custom properties from the shared color and variable files that had
 no CSS consumers. I kept the short spacing aliases that are used by the
