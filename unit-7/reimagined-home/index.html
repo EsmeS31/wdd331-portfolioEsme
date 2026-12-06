@@ -44,7 +44,7 @@
                 <iframe
                 width="1654"
                 height="860"
-                src="https://www.youtube.com/embed/c6tjDRVjcrA?autoplay=1&amp;mute=1&amp;playsinline=1&amp;loop=1&amp;playlist=c6tjDRVjcrA&amp;cc_load_policy=0&amp;controls=0"
+                src="https://www.youtube.com/embed/c6tjDRVjcrA?autoplay=1&amp;mute=1&amp;playsinline=1&amp;loop=1&amp;playlist=c6tjDRVjcrA&amp;cc_load_policy=0&amp;controls=0&amp;enablejsapi=1&amp;origin=https%3A%2F%2Fesmes31.github.io"
                 title="Gathering in Devotion"
                 frameborder="0"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -67,7 +67,7 @@
                 <p>Discover a university where students learn, grow, and prepare to lead in their homes, communities, and careers. Here are a few facts about the people who make up BYU-Idaho.</p>
                 <span class="facts-link">Explore BYU-Idaho facts <span aria-hidden="true">→</span></span>
             </div>
-            <div class="facts-grid" aria-label="BYU-Idaho enrollment facts for Winter Semester 2026">
+            <div class="facts-grid" role="group" aria-label="BYU-Idaho enrollment facts for Winter Semester 2026">
                 <article class="fact-card">
                     <p class="fact-number">20,173</p>
                     <h3>Matriculated students</h3>
@@ -115,7 +115,7 @@
                     <span class="benefit-copy">
                         <span class="benefit-title" id="benefit-faith-title">Develop Discipleship</span>
                         <span class="benefit-description">Grow in academic and professional skills, faith, integrity, and Christlike attributes.</span>
-                        <span class="benefit-more">Learn more <span aria-hidden="true">→</span></span>
+                        <a class="benefit-more" href="#student-stories">Learn more <span aria-hidden="true">→</span></a>
                     </span>
                 </article>
                 <article class="benefit-card" aria-labelledby="benefit-learning-title">
@@ -124,7 +124,7 @@
                     <span class="benefit-copy">
                         <span class="benefit-title" id="benefit-learning-title">Education Designed to Take You Further</span>
                         <span class="benefit-description">Prepare for careers and graduate school with rigorous, teaching-focused classes, personal mentorship, and hands-on learning.</span>
-                        <span class="benefit-more">Learn more <span aria-hidden="true">→</span></span>
+                        <a class="benefit-more" href="#student-stories">Learn more <span aria-hidden="true">→</span></a>
                     </span>
                 </article>
                 <article class="benefit-card" aria-labelledby="benefit-community-title">
@@ -133,34 +133,32 @@
                     <span class="benefit-copy">
                         <span class="benefit-title" id="benefit-community-title">Find Your Fun</span>
                         <span class="benefit-description">Meet new people, build lifelong friendships, and find something to enjoy with thousands of campus activities and nearby outdoor adventures.</span>
-                        <span class="benefit-more">Learn more <span aria-hidden="true">→</span></span>
+                        <a class="benefit-more" href="#student-stories">Learn more <span aria-hidden="true">→</span></a>
                     </span>
                 </article>
             </div>
         </section>
 
         <section class="testimonials" id="student-stories" aria-labelledby="testimonials-title">
-            <div class="testimonials-inner">
-                <header class="testimonials-heading">
-                    <h2 id="testimonials-title">Hear What Students Are Saying</h2>
-                    <span class="testimonials-divider" aria-hidden="true"></span>
-                    <p>93% of graduating students say they would choose BYU-Idaho again. Hear how BYU-Idaho shaped their faith, learning, and future.</p>
-                </header>
+            <header class="section-heading">
+                <p class="eyebrow">Student stories</p>
+                <h2 id="testimonials-title">Hear What Students Are Saying</h2>
+                <p>93% of graduating students say they would choose BYU-Idaho again. Hear how BYU-Idaho shaped their faith, learning, and future.</p>
+            </header>
 
-                <div class="carousel-stage" aria-label="Student testimonial carousel">
-                    <button class="carousel-arrow carousel-previous" id="story-previous" type="button" aria-label="Show previous student story">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
-                    </button>
-                    <div class="carousel-viewport" id="carousel-viewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Student stories">
-                        <div class="testimonial-track" id="testimonial-track"></div>
-                    </div>
-                    <button class="carousel-arrow carousel-next" id="story-next" type="button" aria-label="Show next student story">
-                        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
-                    </button>
+            <div class="carousel-stage" role="group" aria-label="Student testimonial carousel">
+                <button class="carousel-arrow carousel-previous" id="story-previous" type="button" aria-label="Show previous student story">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                </button>
+                <div class="carousel-viewport" id="carousel-viewport" tabindex="0" role="region" aria-roledescription="carousel" aria-label="Student stories">
+                    <div class="testimonial-track" id="testimonial-track"></div>
                 </div>
-                <div class="carousel-pagination">
-                    <div class="carousel-dots" id="carousel-dots" role="group" aria-label="Choose a student story"></div>
-                </div>
+                <button class="carousel-arrow carousel-next" id="story-next" type="button" aria-label="Show next student story">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                </button>
+            </div>
+            <div class="carousel-pagination">
+                <div class="carousel-dots" id="carousel-dots" role="group" aria-label="Choose a student story"></div>
             </div>
 
             <dialog class="story-dialog" id="story-dialog" aria-labelledby="dialog-title">
@@ -179,7 +177,7 @@
 
     <footer class="site-footer" aria-label="Site footer">
         <div class="footer-inner">
-            <nav class="footer-columns" aria-label="Footer information">
+            <div class="footer-columns">
                 <div class="footer-column">
                     <h2>Security &amp; Brand</h2>
                     <span>Report Copyright Infringement</span>
@@ -198,7 +196,7 @@
                     <span>Maps &amp; Directions</span>
                     <span>Jobs</span>
                 </div>
-            </nav>
+            </div>
             <a class="footer-wordmark" href="#home" aria-label="Return to the BYU-Idaho student project homepage">
                 <img src="images/byu-idaho-logo.png" alt="Brigham Young University–Idaho">
             </a>
