@@ -48,7 +48,7 @@
         slide.setAttribute('aria-roledescription', 'slide');
         slide.setAttribute('aria-label', `Story ${index + 1} of ${stories.length}`);
         slide.innerHTML = `
-            <div class="testimonial-media" tabindex="-1" role="group">
+            <div class="testimonial-media">
                 <img class="testimonial-poster" src="${story.poster}" alt="" loading="lazy">
                 <span class="testimonial-duration">${story.duration}</span>
                 <button class="testimonial-play" type="button" aria-label="Play story: ${story.title}">${playIcon}</button>
@@ -68,18 +68,9 @@
 
         const media = slide.querySelector('.testimonial-media');
         const playButton = slide.querySelector('.testimonial-play');
-        media.setAttribute('aria-label', `Open story: ${story.title}`);
         media.addEventListener('click', (event) => {
             if (slide.classList.contains('is-side')) {
                 selectStory(index);
-            } else if (!event.target.closest('button')) {
-                openStory(index, media);
-            }
-        });
-        media.addEventListener('keydown', (event) => {
-            if (event.target === media && (event.key === 'Enter' || event.key === ' ')) {
-                event.preventDefault();
-                openStory(index, media);
             }
         });
         playButton.addEventListener('click', (event) => openStory(index, event.currentTarget));
@@ -106,7 +97,6 @@
             slide.style.zIndex = String(isActive ? 3 : isSide ? 2 : 0);
             slide.style.transform = `translateX(${travel}px) scale(${scale})`;
             slide.setAttribute('aria-hidden', String(!isActive));
-            slide.querySelector('.testimonial-media').tabIndex = isActive ? 0 : -1;
             slide.querySelector('.testimonial-play').tabIndex = isActive ? 0 : -1;
             slide.querySelector('.watch-story').tabIndex = isActive ? 0 : -1;
         });
